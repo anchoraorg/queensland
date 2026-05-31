@@ -475,7 +475,7 @@ header.header-wrapper.nav-open .nav-search-icon {
   header .nav-menu ul[role="menubar"] {
     display: flex;
     align-items: center;
-    gap: 44px;
+    gap: 14px;
     list-style: none;
     padding: 0;
     margin: 0;
