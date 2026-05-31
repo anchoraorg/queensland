@@ -3,13 +3,19 @@ export default async function decorate(block) {
   const rows = [...block.children].map((row) => {
     const cols = [...row.children];
     const ctaLink = cols[2]?.querySelector('a');
-    const imageLink = cols[3]?.querySelector('a');
+    const imageCol = cols[3];
+    const imageLink = imageCol?.querySelector('a');
+    const imageUrl = imageLink?.getAttribute('href')
+      || imageLink?.href
+      || imageCol?.querySelector('.button-container a')?.getAttribute('href')
+      || imageCol?.textContent.trim()
+      || '';
     return {
       name: cols[0]?.textContent.trim() || '',
       description: cols[1]?.textContent.trim() || '',
       ctaText: ctaLink?.textContent.trim() || 'Explore',
-      ctaHref: ctaLink?.href || '#',
-      image: imageLink?.href || cols[3]?.textContent.trim() || '',
+      ctaHref: ctaLink?.getAttribute('href') || ctaLink?.href || '#',
+      image: imageUrl,
     };
   });
 
