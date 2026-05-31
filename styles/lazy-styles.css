@@ -160,12 +160,12 @@ main > .section:nth-child(7) .default-content-wrapper ul {
   display: grid;
   grid-template-columns: 40% 1fr 1fr 1fr;
   grid-template-rows: 1fr 1fr;
-  gap: 12px;
+  gap: 0;
 }
 
 main > .section:nth-child(7) .default-content-wrapper li {
   position: relative;
-  border-radius: 12px;
+  border-radius: 0;
   overflow: hidden;
   background: #333f48;
   min-height: 200px;
