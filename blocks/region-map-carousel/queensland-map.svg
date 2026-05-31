@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1370 840">
+  <defs>
+    <linearGradient id="rmc-fade-left" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rmc-fade-right" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rmc-fade-top" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rmc-fade-bottom" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g id="map-Regions">
+    <!-- Southern Queensland Country -->
+    <path class="rmc-region" data-region="Southern-Queensland-Country" tabindex="0" role="button" aria-label="Southern Queensland Country"
+      d="M480,620 L520,590 L580,600 L620,640 L640,700 L600,740 L540,730 L490,690 Z"/>
+
+    <!-- Brisbane -->
+    <path class="rmc-region" data-region="Brisbane" tabindex="0" role="button" aria-label="Brisbane"
+      d="M680,580 L710,560 L740,570 L750,600 L730,620 L700,620 L680,600 Z"/>
+
+    <!-- Great Barrier Reef -->
+    <path class="rmc-region" data-region="Great-Barrier-Reef" tabindex="0" role="button" aria-label="Great Barrier Reef"
+      d="M820,180 L860,160 L900,180 L910,220 L890,260 L850,270 L820,240 Z"/>
+
+    <!-- Tropical North Queensland -->
+    <path class="rmc-region" data-region="Tropical-North-Queensland" tabindex="0" role="button" aria-label="Tropical North Queensland"
+      d="M620,80 L680,60 L740,80 L760,140 L740,200 L680,220 L620,180 L610,120 Z"/>
+
+    <!-- Outback Queensland -->
+    <path class="rmc-region" data-region="Outback-Queensland" tabindex="0" role="button" aria-label="Outback Queensland"
+      d="M300,250 L420,220 L520,260 L560,360 L540,460 L440,500 L340,460 L280,360 Z"/>
+
+    <!-- Townsville North Queensland -->
+    <path class="rmc-region" data-region="Townsville-North-Queensland" tabindex="0" role="button" aria-label="Townsville North Queensland"
+      d="M640,200 L700,190 L740,220 L750,270 L720,310 L670,310 L640,270 Z"/>
+
+    <!-- The Whitsundays -->
+    <path class="rmc-region" data-region="The-Whitsundays" tabindex="0" role="button" aria-label="The Whitsundays"
+      d="M720,300 L770,280 L810,300 L820,340 L790,370 L740,360 L720,330 Z"/>
+
+    <!-- Mackay Region -->
+    <path class="rmc-region" data-region="Mackay-region" tabindex="0" role="button" aria-label="Mackay Region"
+      d="M700,360 L750,350 L780,380 L780,420 L750,440 L710,430 L690,400 Z"/>
+
+    <!-- Southern Great Barrier Reef -->
+    <path class="rmc-region" data-region="Southern-Great-Barrier-Reef" tabindex="0" role="button" aria-label="Southern Great Barrier Reef"
+      d="M740,440 L790,420 L830,440 L840,490 L810,520 L760,510 L740,480 Z"/>
+
+    <!-- Fraser Coast -->
+    <path class="rmc-region" data-region="Fraser-Coast" tabindex="0" role="button" aria-label="Fraser Coast"
+      d="M700,500 L740,490 L770,510 L770,550 L740,570 L710,560 L690,530 Z"/>
+
+    <!-- Sunshine Coast -->
+    <path class="rmc-region" data-region="Sunshine-Coast" tabindex="0" role="button" aria-label="Sunshine Coast"
+      d="M710,550 L740,540 L760,560 L760,590 L740,600 L720,590 L710,570 Z"/>
+
+    <!-- Gold Coast -->
+    <path class="rmc-region" data-region="Gold-Coast" tabindex="0" role="button" aria-label="Gold Coast"
+      d="M720,620 L750,610 L770,630 L770,660 L750,680 L720,670 L710,650 Z"/>
+  </g>
+
+  <!-- Fade overlays for visual edge effect -->
+  <g id="map-Fades">
+    <rect x="0" y="0" width="80" height="840" fill="url(#rmc-fade-left)"/>
+    <rect x="1290" y="0" width="80" height="840" fill="url(#rmc-fade-right)"/>
+    <rect x="0" y="0" width="1370" height="60" fill="url(#rmc-fade-top)"/>
+    <rect x="0" y="780" width="1370" height="60" fill="url(#rmc-fade-bottom)"/>
+  </g>
+</svg>
