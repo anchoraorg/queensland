@@ -1,13 +1,15 @@
 export default async function decorate(block) {
-  // 1. Parse block table rows: [regionName, description, ctaText, ctaHref, imageUrl]
+  // 1. Parse block table rows from delivered HTML structure
   const rows = [...block.children].map((row) => {
     const cols = [...row.children];
+    const ctaLink = cols[2]?.querySelector('a');
+    const imageLink = cols[3]?.querySelector('a');
     return {
       name: cols[0]?.textContent.trim() || '',
       description: cols[1]?.textContent.trim() || '',
-      ctaText: cols[2]?.textContent.trim() || 'Explore',
-      ctaHref: cols[3]?.textContent.trim() || '#',
-      image: cols[4]?.querySelector('img')?.src || cols[4]?.textContent.trim() || '',
+      ctaText: ctaLink?.textContent.trim() || 'Explore',
+      ctaHref: ctaLink?.href || '#',
+      image: imageLink?.href || cols[3]?.textContent.trim() || '',
     };
   });
 
