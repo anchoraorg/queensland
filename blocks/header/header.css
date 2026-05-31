@@ -451,14 +451,14 @@ header.header-wrapper.nav-open .nav-search-icon {
   header .nav-menu {
     display: flex;
     align-items: center;
-    flex: 1;
-    justify-content: flex-end;
+    gap: 2.75rem;
+    height: 100%;
   }
 
   header .nav-icons {
     display: flex;
     align-items: center;
-    gap: 24px;
+    gap: 2rem;
     flex-shrink: 0;
   }
 
@@ -474,9 +474,9 @@ header.header-wrapper.nav-open .nav-search-icon {
   header .nav-menu ul[role="menubar"] {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 2.75rem;
     list-style: none;
-    padding: 0;
+    padding: 0 0 0 2.75rem;
     margin: 0;
   }
 
@@ -493,7 +493,7 @@ header.header-wrapper.nav-open .nav-search-icon {
     font-family: var(--heading-font-family);
     font-size: 1.25rem;
     font-weight: 700;
-    letter-spacing: var(--tracking-wide);
+    letter-spacing: 0.1rem;
     color: #fff;
     text-transform: uppercase;
     padding: 0;
@@ -766,6 +766,20 @@ header.header-wrapper.nav-open .nav-search-icon {
     text-decoration: none;
     transition: opacity 0.2s ease;
   }
+
+  /* stylelint-disable no-descending-specificity */
+  header .nav-bookmark-icon img,
+  header .nav-bookmark-icon svg {
+    width: 24.6px;
+    height: auto;
+  }
+
+  header .nav-search-icon img,
+  header .nav-search-icon svg {
+    width: 24px;
+    height: 28px;
+  }
+  /* stylelint-enable no-descending-specificity */
 
   header .nav-bookmark-icon:hover,
   header .nav-search-icon:hover {
