@@ -6,6 +6,6 @@
     "selector": "header#header-menu2"
   },
   "usage": {
-    "pagesUsing": ["/"]
+    "pagesUsing": ["/home-v1"]
   }
 }
