@@ -149,27 +149,98 @@ main > .section:nth-child(7) {
 
 /* "What holiday feeling are you?" — masonry-style grid */
 
-main > .section:nth-child(8) .default-content-wrapper h2 {
+main > .section:nth-child(7) .default-content-wrapper h2 {
   margin-bottom: 30px;
 }
 
-main > .section:nth-child(8) .default-content-wrapper ul {
+main > .section:nth-child(7) .default-content-wrapper ul {
   list-style: none;
   padding: 0;
   margin: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 16px;
+  grid-template-columns: 40% 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 12px;
 }
 
-main > .section:nth-child(8) .default-content-wrapper li {
+main > .section:nth-child(7) .default-content-wrapper li {
   position: relative;
   border-radius: 12px;
   overflow: hidden;
   background: #333f48;
-  min-height: 180px;
+  min-height: 200px;
   display: flex;
   align-items: flex-end;
+}
+
+main > .section:nth-child(7) .default-content-wrapper li:first-child {
+  grid-row: span 2;
+  min-height: 440px;
+}
+
+main > .section:nth-child(7) .default-content-wrapper li p:first-child {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+}
+
+main > .section:nth-child(7) .default-content-wrapper li p:first-child a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+main > .section:nth-child(7) .default-content-wrapper li p:first-child img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main > .section:nth-child(7) .default-content-wrapper li p:last-child {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  margin-top: auto;
+  width: 100%;
+  padding: 40px 20px 20px;
+  background: linear-gradient(to top, rgb(0 0 0 / 70%) 0%, transparent 100%);
+}
+
+main > .section:nth-child(7) .default-content-wrapper li p:last-child a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  font-family: var(--heading-font-family);
+  font-size: 22px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  text-align: center;
+}
+
+/* "Be our plus one?" — Events carousel */
+
+main > .section:nth-child(8) .default-content-wrapper ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 12px;
+}
+
+main > .section:nth-child(8) .default-content-wrapper li {
+  flex: 0 0 220px;
+  scroll-snap-align: start;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #333f48;
+  min-height: 280px;
+  display: flex;
+  align-items: flex-end;
+  position: relative;
 }
 
 main > .section:nth-child(8) .default-content-wrapper li p:first-child {
@@ -201,44 +272,76 @@ main > .section:nth-child(8) .default-content-wrapper li p:last-child {
 
 main > .section:nth-child(8) .default-content-wrapper li p:last-child a {
   display: block;
-  padding: 20px;
+  padding: 16px;
   color: #fff;
   text-decoration: none;
   font-family: var(--heading-font-family);
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 1px;
 }
 
-main > .section:nth-child(8) .default-content-wrapper li:first-child {
-  grid-row: span 2;
-  min-height: 376px;
+main > .section:nth-child(8) .default-content-wrapper > p:last-child a {
+  display: inline-block;
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: 2px solid var(--text-color);
+  padding: 10px 24px;
+  border-radius: 30px;
 }
 
-/* "Be our plus one?" — Events carousel */
+/* "Unlock more Queensland magic" — Article grid */
 
 main > .section:nth-child(9) .default-content-wrapper ul {
   list-style: none;
   padding: 0;
-  margin: 0 0 20px;
-  display: flex;
-  gap: 20px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  padding-bottom: 12px;
+  margin: 0 0 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto auto;
+  gap: 16px;
 }
 
 main > .section:nth-child(9) .default-content-wrapper li {
-  flex: 0 0 220px;
-  scroll-snap-align: start;
   border-radius: 12px;
   overflow: hidden;
-  background: #333f48;
-  min-height: 280px;
+  background: #1a1a2e;
+  min-height: 200px;
   display: flex;
   align-items: flex-end;
   position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+main > .section:nth-child(9) .default-content-wrapper li:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 20%);
+}
+
+main > .section:nth-child(9) .default-content-wrapper li:first-child {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  min-height: 420px;
+}
+
+main > .section:nth-child(9) .default-content-wrapper li:nth-child(2),
+main > .section:nth-child(9) .default-content-wrapper li:nth-child(3) {
+  min-height: 200px;
+}
+
+main > .section:nth-child(9) .default-content-wrapper li:nth-child(4),
+main > .section:nth-child(9) .default-content-wrapper li:nth-child(5) {
+  min-height: 200px;
+}
+
+main > .section:nth-child(9) .default-content-wrapper li:nth-child(6),
+main > .section:nth-child(9) .default-content-wrapper li:nth-child(7) {
+  min-height: 200px;
 }
 
 main > .section:nth-child(9) .default-content-wrapper li p:first-child {
@@ -257,6 +360,11 @@ main > .section:nth-child(9) .default-content-wrapper li p:first-child img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+main > .section:nth-child(9) .default-content-wrapper li:hover p:first-child img {
+  transform: scale(1.05);
 }
 
 main > .section:nth-child(9) .default-content-wrapper li p:last-child {
@@ -265,19 +373,21 @@ main > .section:nth-child(9) .default-content-wrapper li p:last-child {
   margin: 0;
   margin-top: auto;
   width: 100%;
-  background: linear-gradient(to top, rgb(0 0 0 / 60%) 0%, transparent 100%);
+  background: linear-gradient(to top, rgb(0 0 0 / 70%) 0%, transparent 100%);
+  padding: 40px 16px 16px;
 }
 
 main > .section:nth-child(9) .default-content-wrapper li p:last-child a {
   display: block;
-  padding: 16px;
   color: #fff;
   text-decoration: none;
-  font-family: var(--heading-font-family);
-  font-size: 18px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+main > .section:nth-child(9) .default-content-wrapper > p:last-child {
+  text-align: left;
 }
 
 main > .section:nth-child(9) .default-content-wrapper > p:last-child a {
@@ -289,57 +399,39 @@ main > .section:nth-child(9) .default-content-wrapper > p:last-child a {
   text-transform: uppercase;
   letter-spacing: 1px;
   border: 2px solid var(--text-color);
-  padding: 10px 24px;
-  border-radius: 30px;
+  padding: 12px 28px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-/* "Unlock more Queensland magic" — Article grid */
+main > .section:nth-child(9) .default-content-wrapper > p:last-child a:hover {
+  background-color: var(--text-color);
+  color: #fff;
+}
+
+/* "Roadtrips that are popular right now" — horizontal cards */
 
 main > .section:nth-child(10) .default-content-wrapper ul {
   list-style: none;
   padding: 0;
-  margin: 0 0 30px;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  grid-template-rows: auto auto auto;
-  gap: 16px;
+  margin: 0;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 12px;
 }
 
 main > .section:nth-child(10) .default-content-wrapper li {
+  flex: 0 0 280px;
+  scroll-snap-align: start;
   border-radius: 12px;
   overflow: hidden;
-  background: #1a1a2e;
-  min-height: 200px;
+  background: #333f48;
+  min-height: 350px;
   display: flex;
   align-items: flex-end;
   position: relative;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-main > .section:nth-child(10) .default-content-wrapper li:hover {
-  transform: scale(1.02);
-  box-shadow: 0 8px 24px rgb(0 0 0 / 20%);
-}
-
-main > .section:nth-child(10) .default-content-wrapper li:first-child {
-  grid-column: 1;
-  grid-row: 1 / 3;
-  min-height: 420px;
-}
-
-main > .section:nth-child(10) .default-content-wrapper li:nth-child(2),
-main > .section:nth-child(10) .default-content-wrapper li:nth-child(3) {
-  min-height: 200px;
-}
-
-main > .section:nth-child(10) .default-content-wrapper li:nth-child(4),
-main > .section:nth-child(10) .default-content-wrapper li:nth-child(5) {
-  min-height: 200px;
-}
-
-main > .section:nth-child(10) .default-content-wrapper li:nth-child(6),
-main > .section:nth-child(10) .default-content-wrapper li:nth-child(7) {
-  min-height: 200px;
 }
 
 main > .section:nth-child(10) .default-content-wrapper li p:first-child {
@@ -358,11 +450,6 @@ main > .section:nth-child(10) .default-content-wrapper li p:first-child img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.3s ease;
-}
-
-main > .section:nth-child(10) .default-content-wrapper li:hover p:first-child img {
-  transform: scale(1.05);
 }
 
 main > .section:nth-child(10) .default-content-wrapper li p:last-child {
@@ -371,95 +458,10 @@ main > .section:nth-child(10) .default-content-wrapper li p:last-child {
   margin: 0;
   margin-top: auto;
   width: 100%;
-  background: linear-gradient(to top, rgb(0 0 0 / 70%) 0%, transparent 100%);
-  padding: 40px 16px 16px;
-}
-
-main > .section:nth-child(10) .default-content-wrapper li p:last-child a {
-  display: block;
-  color: #fff;
-  text-decoration: none;
-  font-size: 15px;
-  font-weight: 600;
-  line-height: 1.3;
-}
-
-main > .section:nth-child(10) .default-content-wrapper > p:last-child {
-  text-align: left;
-}
-
-main > .section:nth-child(10) .default-content-wrapper > p:last-child a {
-  display: inline-block;
-  color: var(--text-color);
-  text-decoration: none;
-  font-weight: 600;
-  font-size: 14px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  border: 2px solid var(--text-color);
-  padding: 12px 28px;
-  border-radius: 4px;
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-main > .section:nth-child(10) .default-content-wrapper > p:last-child a:hover {
-  background-color: var(--text-color);
-  color: #fff;
-}
-
-/* "Roadtrips that are popular right now" — horizontal cards */
-
-main > .section:nth-child(11) .default-content-wrapper ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  gap: 20px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  padding-bottom: 12px;
-}
-
-main > .section:nth-child(11) .default-content-wrapper li {
-  flex: 0 0 280px;
-  scroll-snap-align: start;
-  border-radius: 12px;
-  overflow: hidden;
-  background: #333f48;
-  min-height: 350px;
-  display: flex;
-  align-items: flex-end;
-  position: relative;
-}
-
-main > .section:nth-child(11) .default-content-wrapper li p:first-child {
-  position: absolute;
-  inset: 0;
-  margin: 0;
-}
-
-main > .section:nth-child(11) .default-content-wrapper li p:first-child a {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-
-main > .section:nth-child(11) .default-content-wrapper li p:first-child img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-main > .section:nth-child(11) .default-content-wrapper li p:last-child {
-  position: relative;
-  z-index: 2;
-  margin: 0;
-  margin-top: auto;
-  width: 100%;
   background: linear-gradient(to top, rgb(0 0 0 / 60%) 0%, transparent 100%);
 }
 
-main > .section:nth-child(11) .default-content-wrapper li p:last-child a {
+main > .section:nth-child(10) .default-content-wrapper li p:last-child a {
   display: block;
   padding: 20px;
   color: #fff;
@@ -477,24 +479,32 @@ main > .section.hero-signup-container {
   padding: 0;
 }
 
+/* Responsive: tablet */
+@media (width <= 900px) {
+  main > .section:nth-child(7) .default-content-wrapper ul {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+  }
+
+  main > .section:nth-child(7) .default-content-wrapper li:first-child {
+    grid-row: span 1;
+    grid-column: span 2;
+    min-height: 300px;
+  }
+
+  main > .section:nth-child(7) .default-content-wrapper li {
+    min-height: 200px;
+  }
+}
+
 /* Desktop grid refinements */
 @media (width >= 900px) {
-  main > .section:nth-child(8) .default-content-wrapper ul {
-    grid-template-columns: repeat(4, 1fr);
-    grid-template-rows: repeat(2, 220px);
-  }
-
-  main > .section:nth-child(8) .default-content-wrapper li:first-child {
-    grid-row: span 2;
-    min-height: auto;
-  }
-
-  main > .section:nth-child(10) .default-content-wrapper ul {
+  main > .section:nth-child(9) .default-content-wrapper ul {
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(3, 200px);
   }
 
-  main > .section:nth-child(10) .default-content-wrapper li:first-child {
+  main > .section:nth-child(9) .default-content-wrapper li:first-child {
     grid-row: 1 / 3;
     min-height: auto;
   }
