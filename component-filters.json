@@ -37,12 +37,6 @@
     ]
   },
   {
-    "id": "carousel-map",
-    "components": [
-      "carousel-map-item"
-    ]
-  },
-  {
     "id": "columns",
     "components": [
       "column"
@@ -55,6 +49,12 @@
       "image",
       "button",
       "title"
+    ]
+  },
+  {
+    "id": "region-map-carousel",
+    "components": [
+      "region-map-carousel-item"
     ]
   },
   {
