@@ -4,11 +4,12 @@ export default async function decorate(block) {
     const cols = [...row.children];
     const ctaLink = cols[2]?.querySelector('a');
     const imageCol = cols[3];
-    const imageLink = imageCol?.querySelector('a');
+    const imageLink = imageCol?.querySelector('a.button')
+      || imageCol?.querySelector('.button-container a')
+      || imageCol?.querySelector('a');
     const imageUrl = imageLink?.getAttribute('href')
       || imageLink?.href
-      || imageCol?.querySelector('.button-container a')?.getAttribute('href')
-      || imageCol?.textContent.trim()
+      || imageCol?.textContent.trim().split('\n')[0]
       || '';
     return {
       name: cols[0]?.textContent.trim() || '',
