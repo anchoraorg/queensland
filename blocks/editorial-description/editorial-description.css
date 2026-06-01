@@ -1,0 +1,68 @@
+.editorial-description {
+  overflow: hidden;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.editorial-description * {
+  max-width: 100%;
+}
+
+.editorial-description h2 {
+  font-weight: 600;
+  margin: 40px 0 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  color: orange;
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.editorial-description h3 {
+  font-weight: 600;
+  margin: 40px 0 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  color: orange;
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.editorial-description p {
+  margin-top: 0;
+  color: rgb(60 70 78);
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+.editorial-description ul li,
+.editorial-description ol li {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+.editorial-description a {
+  color: rgb(0 129 125);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.editorial-description a:hover {
+  text-decoration: underline;
+}
+
+.editorial-description strong,
+.editorial-description b {
+  font-weight: 600;
+}
+
+.editorial-description em {
+  font-style: italic;
+}
+
+.editorial-description img {
+  height: auto;
+}
