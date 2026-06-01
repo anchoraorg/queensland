@@ -480,7 +480,7 @@ main > .section:nth-child(10) .default-content-wrapper li p:last-child a {
 }
 
 /* "Ready to ROAM?" section — remove default section margin */
-main > .section.hero-signup-container {
+main > .section.home-signup-container {
   margin: 0;
   padding: 0;
 }
