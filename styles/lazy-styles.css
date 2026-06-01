@@ -734,7 +734,49 @@ main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapp
   text-decoration: underline;
 }
 
-/* Author byline styles in blocks/author-byline/author-byline.css */
+/* Author byline section */
+main > .section:nth-child(2) > .default-content-wrapper {
+  max-width: 250px;
+  margin: 0 auto;
+}
+
+main > .section:nth-child(2) > .default-content-wrapper hr {
+  display: block;
+  width: 60px;
+  height: 1px;
+  border: none;
+  background-color: rgb(166 184 193 / 50%);
+  margin: 35px auto 22.5px;
+}
+
+main > .section:nth-child(2) > .default-content-wrapper hr:last-child {
+  margin: 22.5px auto 35px;
+}
+
+main > .section:nth-child(2) > .default-content-wrapper p:has(img) {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 0;
+}
+
+main > .section:nth-child(2) > .default-content-wrapper p:has(img) img {
+  width: 48px;
+  min-width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+main > .section:nth-child(2) > .default-content-wrapper p + p {
+  font-size: 0.875rem;
+  font-style: italic;
+  color: rgb(136 153 163);
+  line-height: 1.5;
+  margin: 0;
+  padding-left: 63px;
+}
 
 /* Article page max-width — only for single-section article pages */
 
