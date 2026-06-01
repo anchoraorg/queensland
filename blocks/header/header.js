@@ -652,12 +652,17 @@ export default async function decorate(block) {
   setupMobileMenu(mobileMenu, hamburgerBtn, headerEl);
 
   // Scroll-based header state: transparent → white background
-  const SCROLL_THRESHOLD = 500;
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > SCROLL_THRESHOLD) {
-      headerEl.classList.add('header-scrolled');
-    } else {
-      headerEl.classList.remove('header-scrolled');
-    }
-  }, { passive: true });
+  const hasHeroCarousel = document.querySelector('.hero-carousel');
+  if (!hasHeroCarousel) {
+    headerEl.classList.add('header-scrolled');
+  } else {
+    const SCROLL_THRESHOLD = 500;
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > SCROLL_THRESHOLD) {
+        headerEl.classList.add('header-scrolled');
+      } else {
+        headerEl.classList.remove('header-scrolled');
+      }
+    }, { passive: true });
+  }
 }
