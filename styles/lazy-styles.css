@@ -25,7 +25,6 @@ main > .section:nth-child(4) {
 }
 
 main > .section:nth-child(4) .default-content-wrapper {
-  max-width: 800px;
   margin: 0 auto;
 }
 
@@ -774,7 +773,82 @@ main > .section:nth-child(2) > .default-content-wrapper > p:last-child img {
   display: block;
 }
 
-/* Article page max-width — only for single-section article pages */
+/* Full-width image section (image-only section below article header) */
+main > .section:nth-child(3) > .default-content-wrapper {
+  max-width: 100%;
+  padding: 0;
+}
+
+main > .section:nth-child(3) > .default-content-wrapper picture img {
+  width: 100%;
+  height: auto;
+  max-height: 516px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Image caption — italic, left-aligned, below full-width image */
+main > .section:nth-child(3) > .default-content-wrapper > p:last-child {
+  margin-top: 10px;
+  margin-bottom: 0;
+  padding: 0 24px;
+}
+
+main > .section:nth-child(3) > .default-content-wrapper > p:last-child em {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  font-style: italic;
+  color: #3c464e;
+}
+
+/* Article editorial content section — override homepage nth-child(4) rules */
+body:not(:has(.hero-carousel)) main > .section:nth-child(4) .default-content-wrapper {
+  max-width: none;
+  padding: 0 24px;
+}
+
+body:not(:has(.hero-carousel)) main > .section:nth-child(4) .default-content-wrapper p {
+  font-size: 1.125rem;
+  line-height: 1.5;
+  color: rgb(60 70 78);
+  margin-top: 0;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+body:not(:has(.hero-carousel)) main > .section:nth-child(4) .default-content-wrapper h3 {
+  font-weight: 600;
+  margin: 40px 0 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  color: orange;
+  font-size: 2.5rem;
+  line-height: 1;
+  text-align: left;
+}
+
+body:not(:has(.hero-carousel)) main > .section:nth-child(4) .default-content-wrapper ul li,
+body:not(:has(.hero-carousel)) main > .section:nth-child(4) .default-content-wrapper ol li {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+body:not(:has(.hero-carousel)) main > .section:nth-child(4) .default-content-wrapper a {
+  color: rgb(0 129 125);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+body:not(:has(.hero-carousel)) main > .section:nth-child(4) .default-content-wrapper a:hover {
+  text-decoration: underline;
+}
+
+body:not(:has(.hero-carousel)) main > .section:nth-child(4) .default-content-wrapper strong,
+body:not(:has(.hero-carousel)) main > .section:nth-child(4) .default-content-wrapper b {
+  font-weight: 600;
+}
 
 /* Related articles grid ("You may also like") */
 .related-articles h2 {
