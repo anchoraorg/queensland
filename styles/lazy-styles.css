@@ -734,65 +734,39 @@ main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapp
   text-decoration: underline;
 }
 
-/* Author byline section */
+/* Editorial description section (season nav + intro + h2) */
 main > .section:nth-child(2) > .default-content-wrapper {
-  max-width: 250px;
+  max-width: 800px;
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: 48px 1fr;
-  grid-template-rows: auto auto auto auto;
-  column-gap: 15px;
-  align-items: center;
+  padding: 0 24px;
+  overflow: hidden;
 }
 
-main > .section:nth-child(2) > .default-content-wrapper hr {
-  grid-column: 1 / -1;
-  display: block;
-  width: 60px;
-  height: 1px;
-  border: none;
-  background-color: rgb(166 184 193 / 50%);
-  margin: 35px auto 22.5px;
-  justify-self: center;
-}
-
-main > .section:nth-child(2) > .default-content-wrapper hr:last-child {
-  margin: 22.5px auto 35px;
-}
-
-main > .section:nth-child(2) > .default-content-wrapper p:has(img) {
-  grid-column: 1;
-  grid-row: 2 / 4;
-  margin: 0;
-}
-
-main > .section:nth-child(2) > .default-content-wrapper p:has(img) img {
-  width: 48px;
-  min-width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  object-fit: cover;
-}
-
-/* Author name */
-main > .section:nth-child(2) > .default-content-wrapper p:nth-child(3) {
-  grid-column: 2;
-  grid-row: 2;
+main > .section:nth-child(2) > .default-content-wrapper p {
+  margin-top: 0;
+  color: rgb(60 70 78);
   font-size: 1.125rem;
-  font-weight: 400;
-  color: rgb(51 63 72);
   line-height: 1.5;
-  margin: 0;
 }
 
-/* Published date */
-main > .section:nth-child(2) > .default-content-wrapper p:nth-child(4) {
-  grid-column: 2;
-  grid-row: 3;
-  font-size: 0.875rem;
-  font-style: italic;
-  color: rgb(136 153 163);
-  line-height: 1.5;
+main > .section:nth-child(2) > .default-content-wrapper a {
+  color: rgb(0 129 125);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+main > .section:nth-child(2) > .default-content-wrapper a:hover {
+  text-decoration: underline;
+}
+
+main > .section:nth-child(2) > .default-content-wrapper h2 {
+  font-weight: 600;
+  margin: 40px 0 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  color: orange;
+  font-size: 3rem;
+  line-height: 1;
   margin: 0;
 }
 
