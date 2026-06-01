@@ -542,6 +542,8 @@ main h1 {
   letter-spacing: 1.6px;
   text-transform: uppercase;
   margin-bottom: 24px;
+  justify-content: center;
+  width: calc(66.6667%);
 }
 
 main h2 {
