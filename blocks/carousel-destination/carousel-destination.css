@@ -45,22 +45,30 @@
   scroll-snap-type: x mandatory;
   overflow: auto hidden;
   padding: 23px 0 22px;
-  scrollbar-width: thin;
-  scrollbar-color: rgb(0 129 125) rgb(165 184 194);
+  scrollbar-width: none;
 }
 
 .carousel-destination .carousel-destination-slides::-webkit-scrollbar {
+  display: none;
+}
+
+/* Swiper-style scrollbar */
+.carousel-destination .carousel-destination-scrollbar {
+  height: 1px;
+  max-width: 300px;
+  margin: 0 auto;
+  background: rgb(166 184 193);
+  position: relative;
+  margin-top: 20px;
+}
+
+.carousel-destination .carousel-destination-scrollbar-drag {
   height: 3px;
-}
-
-.carousel-destination .carousel-destination-slides::-webkit-scrollbar-track {
-  background: rgb(165 184 194);
-  border-radius: 10px;
-}
-
-.carousel-destination .carousel-destination-slides::-webkit-scrollbar-thumb {
+  top: -1px;
+  position: absolute;
   background: rgb(0 129 125);
   border-radius: 0;
+  transition: transform 0.1s ease-out;
 }
 
 /* Individual slide / card */

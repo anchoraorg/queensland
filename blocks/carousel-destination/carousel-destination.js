@@ -54,6 +54,28 @@ export default function decorate(block) {
 
   container.append(slidesWrapper);
 
+  // Custom scrollbar
+  const scrollbar = document.createElement('div');
+  scrollbar.classList.add('carousel-destination-scrollbar');
+  const scrollbarDrag = document.createElement('div');
+  scrollbarDrag.classList.add('carousel-destination-scrollbar-drag');
+  scrollbar.append(scrollbarDrag);
+  container.append(scrollbar);
+
+  slidesWrapper.addEventListener('scroll', () => {
+    const { scrollLeft, scrollWidth, clientWidth } = slidesWrapper;
+    const scrollRatio = scrollLeft / (scrollWidth - clientWidth);
+    const trackWidth = scrollbar.clientWidth;
+    const dragWidth = Math.max(trackWidth * (clientWidth / scrollWidth), 40);
+    const maxOffset = trackWidth - dragWidth;
+    scrollbarDrag.style.width = `${dragWidth}px`;
+    scrollbarDrag.style.transform = `translate3d(${scrollRatio * maxOffset}px, 0, 0)`;
+  });
+
+  requestAnimationFrame(() => {
+    slidesWrapper.dispatchEvent(new Event('scroll'));
+  });
+
   if (!isSingleSlide) {
     const slideNavButtons = document.createElement('div');
     slideNavButtons.classList.add('carousel-destination-navigation-buttons');
