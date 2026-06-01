@@ -37,9 +37,11 @@
 }
 
 .home-signup-bg img {
+  object-fit: cover;
   width: 100%;
-  height: auto;
-  display: block;
+  height: 100%;
+  position: absolute;
+  inset: 0;
 }
 
 .home-signup-content {
