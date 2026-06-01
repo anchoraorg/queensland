@@ -5,12 +5,19 @@ export default function decorate(block) {
 
   block.textContent = '';
 
-  // Background image
+  // Background image — delivered as <a href="imageURL">altText</a>
   const bgWrapper = document.createElement('div');
   bgWrapper.className = 'home-signup-bg';
-  const pic = imageRow?.querySelector('picture');
-  if (pic) {
-    bgWrapper.append(pic);
+  const link = imageRow?.querySelector('a');
+  if (link) {
+    const img = document.createElement('img');
+    img.src = link.href;
+    img.alt = link.textContent || '';
+    img.loading = 'eager';
+    bgWrapper.append(img);
+  } else {
+    const pic = imageRow?.querySelector('picture');
+    if (pic) bgWrapper.append(pic);
   }
   block.append(bgWrapper);
 
@@ -24,7 +31,11 @@ export default function decorate(block) {
       if (el.tagName === 'P' && el.querySelector('img')) {
         const icon = document.createElement('div');
         icon.className = 'home-signup-icon';
-        icon.append(el.querySelector('img'));
+        const img = el.querySelector('img');
+        if (img.src.includes('about:error') || img.src.includes('/content/dam/')) {
+          img.src = '/icons/edmicon.svg';
+        }
+        icon.append(img);
         overlay.append(icon);
       } else {
         overlay.append(el.cloneNode(true));
