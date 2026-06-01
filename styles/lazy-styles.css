@@ -665,12 +665,24 @@ main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapp
 
 main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:has(img) {
   width: 100%;
+  position: relative;
 }
 
 main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:has(img) img {
   width: 100%;
   height: auto;
   display: block;
+}
+
+/* Bookmark heart icon below hero image */
+main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:has(img)::after {
+  content: "";
+  display: block;
+  width: 24px;
+  height: 22px;
+  margin: 16px auto 0;
+  background: url("/icons/bookmark-heart.svg") no-repeat center / contain;
+  cursor: pointer;
 }
 
 /* GUIDE badge — blue pill below H1 */
