@@ -703,22 +703,7 @@ main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapp
   margin-bottom: 24px;
 }
 
-/* Breadcrumb — last paragraph in hero section */
-main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:last-child {
-  font-size: 14px;
-  color: #586f78;
-  margin: 16px 0;
-}
-
-main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:last-child a {
-  color: #00817d;
-  font-weight: 400;
-  text-decoration: none;
-}
-
-main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:last-child a:hover {
-  text-decoration: underline;
-}
+/* Breadcrumb styles moved to blocks/breadcrumb/breadcrumb.css */
 
 .breadcrumb a {
   color: #00817d;

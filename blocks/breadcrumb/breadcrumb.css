@@ -1,0 +1,41 @@
+.breadcrumb {
+  padding: 16px 24px;
+  text-align: left;
+}
+
+.breadcrumb-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 14px;
+  color: #586f78;
+}
+
+.breadcrumb-nav a {
+  color: #00817d;
+  text-decoration: none;
+  font-weight: 400;
+}
+
+.breadcrumb-nav a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb-sep {
+  display: inline-flex;
+  align-items: center;
+}
+
+.breadcrumb-sep::after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 10px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 15' width='9' height='15'%3E%3Cpath fill='%23586f78' fill-rule='evenodd' d='M1.70365 0L0 1.7512 5.59271 7.5 0 13.24724 1.70365 15 9 7.5z'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+
+.breadcrumb-current {
+  color: #586f78;
+  font-weight: 400;
+}
