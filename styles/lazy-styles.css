@@ -736,7 +736,6 @@ main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapp
 
 /* Editorial description section (season nav + intro + h2) */
 main > .section:nth-child(2) > .default-content-wrapper {
-  max-width: 800px;
   padding: 0 24px;
   overflow: hidden;
 }
