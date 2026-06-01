@@ -516,3 +516,255 @@ main > .section.hero-signup-container {
     min-height: auto;
   }
 }
+
+/* ============================================================
+   ARTICLE PAGE STYLING
+   Styles for long-form guide/article pages (wildlife calendar etc.)
+   ============================================================ */
+
+/* Article body text */
+body.article main .default-content-wrapper p {
+  font-family: var(--body-font-family);
+  font-size: 18px;
+  font-weight: 400;
+  color: #3c464e;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+/* Article headings — orange */
+body.article main h2 {
+  font-family: var(--heading-font-family);
+  font-size: 48px;
+  font-weight: 600;
+  color: #ffa500;
+  line-height: 1;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  margin-top: 48px;
+  margin-bottom: 24px;
+}
+
+body.article main h3 {
+  font-family: var(--heading-font-family);
+  font-size: 40px;
+  font-weight: 600;
+  color: #ffa500;
+  line-height: 1;
+  margin-top: 36px;
+  margin-bottom: 16px;
+}
+
+/* Article list items */
+body.article main .default-content-wrapper ul {
+  padding-left: 20px;
+  margin-bottom: 24px;
+}
+
+body.article main .default-content-wrapper li {
+  font-family: var(--body-font-family);
+  font-size: 18px;
+  line-height: 1.5;
+  color: #333f48;
+  margin-bottom: 15px;
+}
+
+/* Article inline links */
+body.article main .default-content-wrapper a {
+  color: #00817d;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+body.article main .default-content-wrapper a:hover {
+  text-decoration: underline;
+}
+
+/* Article full-width section images */
+body.article main .default-content-wrapper picture {
+  display: block;
+  margin: 32px 0;
+}
+
+body.article main .default-content-wrapper picture img {
+  width: 100%;
+  height: auto;
+  max-height: 516px;
+  object-fit: cover;
+  display: block;
+  border-radius: 0;
+}
+
+/* Author byline */
+body.article .article-byline {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+body.article .article-byline img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+body.article .article-byline p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #333f48;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Season navigation links */
+body.article .season-nav {
+  margin: 24px 0;
+}
+
+body.article .season-nav a {
+  color: #00817d;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0 8px;
+}
+
+body.article .season-nav a:hover {
+  text-decoration: underline;
+}
+
+/* GUIDE label */
+body.article .guide-label {
+  font-family: var(--body-font-family);
+  font-size: 12px;
+  font-weight: 500;
+  color: #586f78;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+/* Breadcrumb */
+body.article .breadcrumb {
+  font-size: 14px;
+  color: #586f78;
+  margin: 16px 0;
+}
+
+body.article .breadcrumb a {
+  color: #00817d;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+body.article .breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* Article page max-width for content */
+body.article main > .section > div {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Related articles grid ("You may also like") */
+body.article .related-articles h2 {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+body.article .related-articles ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+body.article .related-articles li {
+  position: relative;
+  border-radius: 0;
+  overflow: hidden;
+  min-height: 468px;
+  background: #333f48;
+}
+
+body.article .related-articles li a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+
+body.article .related-articles li img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+body.article .related-articles li p:last-child {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 40px 20px 24px;
+  background: linear-gradient(to top, rgb(0 0 0 / 70%) 0%, transparent 100%);
+  margin: 0;
+}
+
+body.article .related-articles li p:last-child a {
+  position: static;
+  color: #fff;
+  font-family: var(--heading-font-family);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+/* Newsletter banner for article pages */
+body.article .newsletter-banner {
+  background: #1a1a2e;
+  padding: 60px 32px;
+  text-align: center;
+  color: #fff;
+}
+
+body.article .newsletter-banner h3 {
+  font-family: var(--heading-font-family);
+  font-size: 48px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+body.article .newsletter-banner p {
+  color: rgb(255 255 255 / 80%);
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto 24px;
+}
+
+/* Responsive article layout */
+@media (width <= 768px) {
+  body.article main h2 {
+    font-size: 36px;
+  }
+
+  body.article main h3 {
+    font-size: 28px;
+  }
+
+  body.article .related-articles ul {
+    grid-template-columns: 1fr;
+  }
+
+  body.article .related-articles li {
+    min-height: 300px;
+  }
+}
