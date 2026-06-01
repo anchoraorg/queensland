@@ -650,15 +650,34 @@ main .default-content-wrapper picture img {
   text-decoration: underline;
 }
 
-/* GUIDE label */
-.guide-label {
+/* Article hero section — flex column, centered, H1 first then GUIDE badge */
+main > .section:first-of-type > .default-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+main > .section:first-of-type > .default-content-wrapper > h1 {
+  order: -1;
+}
+
+/* GUIDE badge — blue pill below H1 */
+main > .section:first-of-type > .default-content-wrapper > p:first-child {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  height: 30px;
+  padding: 0 10px;
+  background-color: rgb(54 90 189);
+  color: #fff;
   font-family: var(--body-font-family);
-  font-size: 12px;
+  font-size: 0.75rem;
   font-weight: 500;
-  color: #586f78;
-  letter-spacing: 1.6px;
+  letter-spacing: 0.1rem;
   text-transform: uppercase;
-  margin-bottom: 8px;
+  line-height: 1.2;
+  margin-bottom: 24px;
 }
 
 /* Breadcrumb */
