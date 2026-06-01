@@ -703,7 +703,24 @@ main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapp
   margin-bottom: 24px;
 }
 
-/* Breadcrumb styles moved to blocks/breadcrumb/breadcrumb.css */
+/* Breadcrumb — last paragraph in hero section, left-aligned */
+main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:last-child {
+  font-size: 14px;
+  color: #586f78;
+  margin: 16px 0;
+  align-self: flex-start;
+  text-align: left;
+}
+
+main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:last-child a {
+  color: #00817d;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:last-child a:hover {
+  text-decoration: underline;
+}
 
 .breadcrumb a {
   color: #00817d;
