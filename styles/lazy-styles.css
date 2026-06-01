@@ -776,7 +776,6 @@ main > .section:nth-child(2) > .default-content-wrapper > p:last-child img {
 
 /* Full-width image section (image-only section below article header) */
 main > .section:nth-child(3) > .default-content-wrapper {
-  max-width: 100%;
   padding: 0;
 }
 
@@ -804,7 +803,6 @@ main > .section:nth-child(3) > .default-content-wrapper > p:last-child em {
 
 /* Article editorial content section — override homepage nth-child(4) rules */
 body:not(:has(.hero-carousel)) main > .section:nth-child(4) .default-content-wrapper {
-  max-width: none;
   padding: 0 24px;
 }
 
