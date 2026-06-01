@@ -42,6 +42,11 @@ export default function decorate(block) {
         }
         icon.append(img);
         overlay.append(icon);
+      } else if (el.tagName === 'P' && el.querySelector('a') && !el.querySelector('img') && el.children.length === 1) {
+        const cta = el.querySelector('a');
+        cta.classList.add('button');
+        el.classList.add('button-wrapper');
+        overlay.append(el.cloneNode(true));
       } else {
         overlay.append(el.cloneNode(true));
       }
