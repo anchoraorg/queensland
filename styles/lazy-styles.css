@@ -663,6 +663,18 @@ main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapp
   order: -1;
 }
 
+main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:has(img) {
+  width: 100%;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:has(img) img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 /* GUIDE badge — blue pill below H1 */
 main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:first-child {
   display: inline-flex;
