@@ -665,8 +665,6 @@ main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapp
 
 main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:has(img) {
   width: 100%;
-  padding: 0 20px;
-  box-sizing: border-box;
 }
 
 main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:has(img) img {
