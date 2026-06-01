@@ -760,6 +760,7 @@ main > .section:nth-child(2) > .default-content-wrapper p:has(img) {
   align-items: center;
   gap: 15px;
   margin: 0;
+  flex-wrap: wrap;
 }
 
 main > .section:nth-child(2) > .default-content-wrapper p:has(img) img {
@@ -771,18 +772,19 @@ main > .section:nth-child(2) > .default-content-wrapper p:has(img) img {
 }
 
 main > .section:nth-child(2) > .default-content-wrapper p:has(img) strong {
+  display: block;
   font-size: 1.125rem;
   font-weight: 400;
   color: rgb(51 63 72);
   line-height: 1.5;
 }
 
-main > .section:nth-child(2) > .default-content-wrapper p:has(em) {
+main > .section:nth-child(2) > .default-content-wrapper p:has(img) em {
+  display: block;
   font-size: 0.875rem;
   font-style: italic;
   color: rgb(51 63 72);
   line-height: 1.5;
-  margin: 0;
 }
 
 /* Article page max-width — only for single-section article pages */
