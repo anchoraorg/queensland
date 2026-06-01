@@ -33,6 +33,17 @@ let carouselId = 0;
 export default function decorate(block) {
   carouselId += 1;
   block.setAttribute('id', `carousel-${carouselId}`);
+
+  // Move section heading above the block wrapper
+  const wrapper = block.closest('.carousel-destination-wrapper');
+  if (wrapper) {
+    const section = wrapper.closest('.section');
+    const heading = section?.querySelector('.default-content-wrapper');
+    if (heading && wrapper.parentElement === section) {
+      section.insertBefore(heading, wrapper);
+    }
+  }
+
   const rows = block.querySelectorAll(':scope > div');
   const isSingleSlide = rows.length < 2;
 
