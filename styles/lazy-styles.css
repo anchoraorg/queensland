@@ -768,6 +768,12 @@ main > .section:nth-child(2) > .default-content-wrapper h2 {
   text-align: left;
 }
 
+main > .section:nth-child(2) > .default-content-wrapper > p:last-child img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 /* Article page max-width — only for single-section article pages */
 
 /* Related articles grid ("You may also like") */
