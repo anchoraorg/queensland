@@ -523,7 +523,7 @@ main > .section.hero-signup-container {
    ============================================================ */
 
 /* Article body text */
-body.article main .default-content-wrapper p {
+main .default-content-wrapper p {
   font-family: var(--body-font-family);
   font-size: 18px;
   font-weight: 400;
@@ -533,7 +533,18 @@ body.article main .default-content-wrapper p {
 }
 
 /* Article headings — orange */
-body.article main h2 {
+main h1 {
+  font-family: var(--heading-font-family);
+  font-size: 56px;
+  font-weight: 600;
+  color: #ffa500;
+  line-height: 1;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+main h2 {
   font-family: var(--heading-font-family);
   font-size: 48px;
   font-weight: 600;
@@ -545,7 +556,7 @@ body.article main h2 {
   margin-bottom: 24px;
 }
 
-body.article main h3 {
+main h3 {
   font-family: var(--heading-font-family);
   font-size: 40px;
   font-weight: 600;
@@ -556,12 +567,12 @@ body.article main h3 {
 }
 
 /* Article list items */
-body.article main .default-content-wrapper ul {
+main .default-content-wrapper ul {
   padding-left: 20px;
   margin-bottom: 24px;
 }
 
-body.article main .default-content-wrapper li {
+main .default-content-wrapper li {
   font-family: var(--body-font-family);
   font-size: 18px;
   line-height: 1.5;
@@ -570,23 +581,23 @@ body.article main .default-content-wrapper li {
 }
 
 /* Article inline links */
-body.article main .default-content-wrapper a {
+main .default-content-wrapper a {
   color: #00817d;
   text-decoration: none;
   font-weight: 600;
 }
 
-body.article main .default-content-wrapper a:hover {
+main .default-content-wrapper a:hover {
   text-decoration: underline;
 }
 
 /* Article full-width section images */
-body.article main .default-content-wrapper picture {
+main .default-content-wrapper picture {
   display: block;
   margin: 32px 0;
 }
 
-body.article main .default-content-wrapper picture img {
+main .default-content-wrapper picture img {
   width: 100%;
   height: auto;
   max-height: 516px;
@@ -596,21 +607,21 @@ body.article main .default-content-wrapper picture img {
 }
 
 /* Author byline */
-body.article .article-byline {
+.article-byline {
   display: flex;
   align-items: center;
   gap: 12px;
   margin: 24px 0;
 }
 
-body.article .article-byline img {
+.article-byline img {
   width: 48px;
   height: 48px;
   border-radius: 50%;
   object-fit: cover;
 }
 
-body.article .article-byline p {
+.article-byline p {
   font-size: 18px;
   font-weight: 400;
   color: #333f48;
@@ -619,11 +630,11 @@ body.article .article-byline p {
 }
 
 /* Season navigation links */
-body.article .season-nav {
+.season-nav {
   margin: 24px 0;
 }
 
-body.article .season-nav a {
+.season-nav a {
   color: #00817d;
   font-size: 18px;
   font-weight: 600;
@@ -631,12 +642,12 @@ body.article .season-nav a {
   padding: 0 8px;
 }
 
-body.article .season-nav a:hover {
+.season-nav a:hover {
   text-decoration: underline;
 }
 
 /* GUIDE label */
-body.article .guide-label {
+.guide-label {
   font-family: var(--body-font-family);
   font-size: 12px;
   font-weight: 500;
@@ -647,36 +658,31 @@ body.article .guide-label {
 }
 
 /* Breadcrumb */
-body.article .breadcrumb {
+.breadcrumb {
   font-size: 14px;
   color: #586f78;
   margin: 16px 0;
 }
 
-body.article .breadcrumb a {
+.breadcrumb a {
   color: #00817d;
   font-weight: 400;
   text-decoration: none;
 }
 
-body.article .breadcrumb a:hover {
+.breadcrumb a:hover {
   text-decoration: underline;
 }
 
-/* Article page max-width for content */
-body.article main > .section > div {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 0 24px;
-}
+/* Article page max-width — only for single-section article pages */
 
 /* Related articles grid ("You may also like") */
-body.article .related-articles h2 {
+.related-articles h2 {
   text-align: center;
   margin-bottom: 32px;
 }
 
-body.article .related-articles ul {
+.related-articles ul {
   list-style: none;
   padding: 0;
   margin: 0;
@@ -685,7 +691,7 @@ body.article .related-articles ul {
   gap: 16px;
 }
 
-body.article .related-articles li {
+.related-articles li {
   position: relative;
   border-radius: 0;
   overflow: hidden;
@@ -693,7 +699,7 @@ body.article .related-articles li {
   background: #333f48;
 }
 
-body.article .related-articles li a {
+.related-articles li a {
   display: block;
   width: 100%;
   height: 100%;
@@ -701,13 +707,13 @@ body.article .related-articles li a {
   inset: 0;
 }
 
-body.article .related-articles li img {
+.related-articles li img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-body.article .related-articles li p:last-child {
+.related-articles li p:last-child {
   position: absolute;
   bottom: 0;
   left: 0;
@@ -717,7 +723,7 @@ body.article .related-articles li p:last-child {
   margin: 0;
 }
 
-body.article .related-articles li p:last-child a {
+.related-articles li p:last-child a {
   position: static;
   color: #fff;
   font-family: var(--heading-font-family);
@@ -728,14 +734,14 @@ body.article .related-articles li p:last-child a {
 }
 
 /* Newsletter banner for article pages */
-body.article .newsletter-banner {
+.newsletter-banner {
   background: #1a1a2e;
   padding: 60px 32px;
   text-align: center;
   color: #fff;
 }
 
-body.article .newsletter-banner h3 {
+.newsletter-banner h3 {
   font-family: var(--heading-font-family);
   font-size: 48px;
   font-weight: 600;
@@ -743,7 +749,7 @@ body.article .newsletter-banner h3 {
   margin-bottom: 16px;
 }
 
-body.article .newsletter-banner p {
+.newsletter-banner p {
   color: rgb(255 255 255 / 80%);
   font-size: 16px;
   max-width: 600px;
@@ -752,19 +758,19 @@ body.article .newsletter-banner p {
 
 /* Responsive article layout */
 @media (width <= 768px) {
-  body.article main h2 {
+  main h2 {
     font-size: 36px;
   }
 
-  body.article main h3 {
+  main h3 {
     font-size: 28px;
   }
 
-  body.article .related-articles ul {
+  .related-articles ul {
     grid-template-columns: 1fr;
   }
 
-  body.article .related-articles li {
+  .related-articles li {
     min-height: 300px;
   }
 }
