@@ -10,14 +10,19 @@ export default function decorate(block) {
   bgWrapper.className = 'home-signup-bg';
   const link = imageRow?.querySelector('a');
   if (link) {
-    const img = document.createElement('img');
-    img.src = link.href;
-    img.alt = link.textContent || '';
-    img.loading = 'eager';
-    bgWrapper.append(img);
+    bgWrapper.style.backgroundImage = `url("${link.href}")`;
+    bgWrapper.setAttribute('role', 'img');
+    bgWrapper.setAttribute('aria-label', link.textContent || '');
   } else {
     const pic = imageRow?.querySelector('picture');
-    if (pic) bgWrapper.append(pic);
+    if (pic) {
+      const img = pic.querySelector('img');
+      if (img) {
+        bgWrapper.style.backgroundImage = `url("${img.src}")`;
+        bgWrapper.setAttribute('role', 'img');
+        bgWrapper.setAttribute('aria-label', img.alt || '');
+      }
+    }
   }
   block.append(bgWrapper);
 
