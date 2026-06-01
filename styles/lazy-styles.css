@@ -479,10 +479,11 @@ main > .section:nth-child(10) .default-content-wrapper li p:last-child a {
   letter-spacing: 1px;
 }
 
-/* "Ready to ROAM?" section — remove default section margin */
+/* "Ready to ROAM?" section — full width, no spacing */
 main > .section.home-signup-container {
   margin: 0;
   padding: 0;
+  max-width: none;
 }
 
 /* Responsive: tablet */
