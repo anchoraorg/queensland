@@ -765,6 +765,7 @@ main > .section:nth-child(2) > .default-content-wrapper h2 {
   color: orange;
   font-size: 3rem;
   line-height: 1;
+  text-align: left;
 }
 
 /* Article page max-width — only for single-section article pages */
