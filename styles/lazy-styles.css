@@ -705,8 +705,9 @@ main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapp
 
 /* Breadcrumb — last paragraph in hero section, left-aligned */
 main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:last-child {
-  font-size: 14px;
-  color: #586f78;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgb(57 71 79);
   margin: 16px 0;
   align-self: flex-start;
   text-align: left;
@@ -714,6 +715,7 @@ main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapp
 
 main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:last-child a {
   color: #00817d;
+  font-size: 0.875rem;
   font-weight: 400;
   text-decoration: none;
 }
