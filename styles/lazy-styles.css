@@ -651,19 +651,20 @@ main .default-content-wrapper picture img {
 }
 
 /* Article hero section — flex column, centered, H1 first then GUIDE badge */
-main > .section:first-of-type > .default-content-wrapper {
+main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
+  padding-top: var(--nav-height, 91px);
 }
 
-main > .section:first-of-type > .default-content-wrapper > h1 {
+main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > h1 {
   order: -1;
 }
 
 /* GUIDE badge — blue pill below H1 */
-main > .section:first-of-type > .default-content-wrapper > p:first-child {
+main > .section:first-of-type:not(:has(.hero-carousel)) > .default-content-wrapper > p:first-child {
   display: inline-flex;
   justify-content: center;
   align-items: center;
